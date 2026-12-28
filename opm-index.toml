@@ -1,0 +1,29 @@
+format_version = 1
+
+[repository]
+name = "OPM Test Repository"
+description = "Test repository for OPM package management"
+provider = "github"
+url = "https://github.com/Reingl/OPM-test-repo"
+updated_at = "2026-12-28"
+ttl_seconds = 3600
+
+[[packages]]
+name = "hello-addon"
+description = "OPM dependency testing addon"
+license = "MIT"
+repository = "Reingl/OPM-test-repo"
+
+[[packages.versions]]
+version = "1.0.0"
+
+[packages.versions.runtime_dependencies]
+hello = "1.2.0"
+
+[[packages.versions.artifacts]]
+os = "android"
+arch = "aarch64"
+filename = "hello-addon-1.0.0-android-aarch64.tar.gz"
+url = "https://github.com/Reingl/OPM-test-repo/releases/download/hello-addon-v1.0.0/hello-addon-1.0.0-android-aarch64.tar.gz"
+sha256 = "8eaa2cb9b47dea53bd67315e85a9cd2c0f01964c609ea0bc395d93312245d17c"
+size = 188
