@@ -1,7 +1,7 @@
 format_version = 1
 
 [repository]
-name = "OPM Test Repository"
+name = "opm-test"
 description = "Test repository for OPM package management"
 provider = "github"
 url = "https://github.com/Reingl/OPM-test-repo"
