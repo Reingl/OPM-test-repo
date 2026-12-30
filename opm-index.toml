@@ -1,4 +1,22 @@
 format_version = 1
 
 [repository]
-name = "mine"
+name = "opm-test-repo"
+provider = "github"
+url = "https://github.com/Reingl/OPM-test-repo"
+ttl_seconds = 3600
+
+[[packages]]
+name = "ripgrep"
+description = "ripgrep (rg) is a fast, Rust-based command-line search tool that recursively scans directories for regex patterns while acting as a modern grep alternative the command usage is rg!!"
+
+[[packages.versions]]
+version = "16.0.0"
+
+[[packages.versions.artifacts]]
+os = "android"
+arch = "aarch64"
+filename = "ripgrep-16.0.0-android-aarch64.tar.gz"
+url = "https://github.com/Reingl/OPM-test-repo/releases/download/ripgrep-v16.0.0/ripgrep-16.0.0-android-aarch64.tar.gz"
+sha256 = "614f37cdd9aa079da3d00344852a378b1d204bc0079ed05b8b061975c6d98d42"
+size = 6973626

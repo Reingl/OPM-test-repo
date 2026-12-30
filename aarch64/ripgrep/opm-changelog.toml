@@ -1,0 +1,37 @@
+format_version = 1
+package = "ripgrep"
+version = "16.0.0"
+summary = "Fast, Rust-based recursive regex search tool that respects .gitignore and skips hidden and binary files by default."
+
+[changes]
+features = [
+  "Add --in and --in0 flags to read target file paths from a file or stream",
+  "Add -G / --glob-not flag as a cleaner alternative to ! for negating globs",
+  "Add --max-bytes flag to limit the number of bytes searched per file",
+  "Support RIPGREP_THREADS environment variable for configuring default parallel search threads",
+  "Add POSIX character class support in bracket expressions",
+  "Add Nushell completion generation via --generate complete-nushell",
+  "Add Zed hyperlink alias",
+  "Re-add riscv64 precompiled binaries to the release pipeline",
+]
+fixes = [
+  "Detect compressed files by magic number rather than relying solely on file extensions",
+  "Continue reading ignore files after encountering invalid UTF-8 lines",
+  "Exclude path separators from character classes",
+  "Detect symlink loops above the search root",
+  "Fix -g !DIRNAME/ matching when the current working directory is DIRNAME",
+  "Fix -v -m N -A k printing remaining input as matches",
+  "Sanitize output paths by removing control codes",
+  "Separate Scheme from Lisp file types",
+]
+improvements = [
+  "Skip path resolution when hyperlinks are disabled for faster execution",
+  "Honor custom line terminators in the regex engine",
+  "Statically link binary on Windows ARM64/MSVC and delay-load userenv.dll on Windows MSVC",
+]
+breaking_changes = []
+security = []
+deprecated = []
+removed = []
+other = []
+

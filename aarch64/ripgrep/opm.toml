@@ -1,0 +1,6 @@
+format_version = 1
+
+[package]
+name = "ripgrep"
+version = "16.0.0"
+description = "ripgrep (rg) is a fast, Rust-based command-line search tool that recursively scans directories for regex patterns while acting as a modern grep alternative the command usage is rg!!"
