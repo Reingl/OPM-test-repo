@@ -4,3 +4,7 @@ format_version = 1
 name = "ripgrep"
 version = "16.0.0"
 description = "ripgrep (rg) is a fast, Rust-based command-line search tool that recursively scans directories for regex patterns while acting as a modern grep alternative the command usage is rg!!"
+
+[[files]]
+path = "bin/rg"
+sha256 = "309957dc79a9d8cb4efd81d4d0ea2991b537a508c443dee90f767d5995a1fd0d"
