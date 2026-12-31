@@ -1,0 +1,11 @@
+format_version = 1
+
+[package]
+name = "zoxide"
+version = "0.11.0"
+description = "A smarter cd command. Supports all major shells."
+os = "android"
+
+[[files]]
+path = "bin/zoxide"
+sha256 = "b0f5e6063d12fe97d9ba2614b2006b46659676b43593c97c1417dd26b890af07"
